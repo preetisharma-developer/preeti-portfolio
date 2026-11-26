@@ -1,0 +1,75 @@
+.custom-navbar {
+  background: #ffffff;
+  padding: 17px 0;
+  box-shadow: 0 4px 20px rgba(40, 30, 90, 0.08);
+  position: relative;
+  z-index: 1000;
+}
+
+.brand-name {
+  font-size: 30px;
+  font-weight: 800;
+  color: #30245f !important;
+  letter-spacing: -1px;
+}
+
+.brand-name span {
+  color: #7657e8;
+}
+
+.custom-navbar .navbar-nav {
+  gap: 12px;
+}
+
+.custom-navbar .nav-link {
+  color: #393650;
+  font-size: 15px;
+  font-weight: 600;
+  padding: 10px 13px !important;
+  transition: color 0.3s;
+}
+
+.custom-navbar .nav-link:hover,
+.custom-navbar .nav-link:focus {
+  color: #7657e8;
+}
+
+.navbar-contact-btn {
+  display: inline-block;
+  padding: 12px 21px;
+  border-radius: 10px;
+  background: linear-gradient(135deg, #5942b5, #8b6cf0);
+  color: white;
+  text-decoration: none;
+  font-weight: 600;
+  transition: 0.3s;
+}
+
+.navbar-contact-btn:hover {
+  color: white;
+  transform: translateY(-2px);
+  box-shadow: 0 7px 18px rgba(89, 66, 181, 0.25);
+}
+
+.custom-navbar .navbar-toggler {
+  border: 1px solid #d8d0f5;
+  padding: 7px 10px;
+}
+
+.custom-navbar .navbar-toggler:focus {
+  box-shadow: 0 0 0 3px rgba(118, 87, 232, 0.15);
+}
+
+@media (max-width: 991px) {
+  .custom-navbar .navbar-nav {
+    align-items: stretch !important;
+    gap: 4px;
+    padding-top: 15px;
+  }
+
+  .navbar-contact-btn {
+    display: inline-block;
+    margin-top: 8px;
+    text-align: center;
+  }
+}
